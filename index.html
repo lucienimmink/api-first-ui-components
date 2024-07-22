@@ -6,12 +6,11 @@
 
 		<title>API first UI components</title>
 
-		<link rel="stylesheet" href="dist/reset.css">
 		<link rel="stylesheet" href="dist/reveal.css">
 		<link rel="stylesheet" href="dist/theme/trsit.css">
 
 		<!-- Theme used for syntax highlighted code -->
-		<link rel="stylesheet" href="plugin/highlight/monokai.css">
+		<link rel="stylesheet" href="plugin/highlight/nightowl.css">
 	</head>
 	<body>
 		<div class="reveal">
@@ -20,21 +19,24 @@
 			</div>
 		</div>
 
+		<script type="module" src="https://jspm.dev/api-viewer-element"></script>
+		<script type="module" src="./dist/api-first-ui-components.mjs"></script>
+
 		<script src="dist/reveal.js"></script>
-		<script src="plugin/notes/notes.js"></script>
 		<script src="plugin/markdown/markdown.js"></script>
 		<script src="plugin/highlight/highlight.js"></script>
+		<script src="plugin/zoom/zoom.js"></script>
 		<script>
 			// More info about initialization & config:
 			// - https://revealjs.com/initialization/
 			// - https://revealjs.com/config/
-			Reveal.initialize({
+			const reveal = Reveal.initialize({
 				controls: false,
 				progress: false,
 				hash: true,
 				transition: 'fade',
-
-				plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
+				keyboard: true,
+				plugins: [ RevealMarkdown, RevealHighlight, RevealZoom ]
 			});
 
 			Reveal.on('slidechanged', event => {
@@ -42,6 +44,11 @@
 				const newTheme = slide?.dataset?.theme;
 				if (newTheme) {
 					document.querySelector('html').dataset.theme = newTheme;
+				}
+				const removeKeybinding = slide?.dataset?.block;
+				if (removeKeybinding) {
+					Reveal.removeKeyBinding(70);
+					Reveal.removeKeyBinding(79);
 				}
 			});
 		</script>

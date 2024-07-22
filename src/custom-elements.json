@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.0.0",
+  "readme": "",
+  "modules": [
+    {
+      "kind": "javascript-module",
+      "path": "hello-world.ts",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "",
+          "name": "HelloWorld",
+          "cssProperties": [
+            {
+              "description": "Controls the text colour",
+              "name": "--text-color",
+              "default": "black"
+            },
+            {
+              "description": "Controls the background colour",
+              "name": "--background-color",
+              "default": "white"
+            }
+          ],
+          "slots": [
+            {
+              "description": "Your light-dom elements will be placed here",
+              "name": "container"
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "type",
+              "type": {
+                "text": "string"
+              },
+              "default": "'wonderful'",
+              "description": "What type is the world today?",
+              "attribute": "type"
+            }
+          ],
+          "events": [
+            {
+              "name": "🎁",
+              "type": {
+                "text": "Event"
+              },
+              "description": "gift - I'm bearing a gift"
+            },
+            {
+              "name": "💣",
+              "type": {
+                "text": "Event"
+              },
+              "description": "bomb - This was a mistake..."
+            }
+          ],
+          "attributes": [
+            {
+              "name": "type",
+              "type": {
+                "text": "string"
+              },
+              "default": "'wonderful'",
+              "description": "What type is the world today?",
+              "fieldName": "type"
+            }
+          ],
+          "superclass": {
+            "name": "LitElement",
+            "package": "lit"
+          },
+          "tagName": "hello-world",
+          "customElement": true
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "HelloWorld",
+          "declaration": {
+            "name": "HelloWorld",
+            "module": "hello-world.ts"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "hello-world",
+          "declaration": {
+            "name": "HelloWorld",
+            "module": "hello-world.ts"
+          }
+        }
+      ]
+    }
+  ]
+}

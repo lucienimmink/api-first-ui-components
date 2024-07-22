@@ -499,6 +499,10 @@ html[data-theme=white] .reveal-viewport {
   transform: translate -600px, 0 scale(0.7);
   border: none;
 }
+.reveal .muted {
+  opacity: 0.75;
+  font-size: 28px;
+}
 
 .reveal .code-wrapper code::-webkit-scrollbar {
   width: 5px;
@@ -520,11 +524,9 @@ html[data-theme=white] .reveal-viewport {
 
 .reveal api-viewer {
   color: black;
-  display: block;
   background: white;
-  transform: scale(0.76);
-  transform-origin: top center;
   margin: 0 auto;
+  min-height: 500px;
 }
 
 /*********************************************
