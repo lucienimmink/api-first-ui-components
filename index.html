@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-theme="black">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+		<title>API first UI components</title>
+
+		<link rel="stylesheet" href="dist/reset.css">
+		<link rel="stylesheet" href="dist/reveal.css">
+		<link rel="stylesheet" href="dist/theme/trsit.css">
+
+		<!-- Theme used for syntax highlighted code -->
+		<link rel="stylesheet" href="plugin/highlight/monokai.css">
+	</head>
+	<body>
+		<div class="reveal">
+			<div class="slides">
+				<section data-markdown="src/index.md" data-separator="^\n---\n$" data-separator-vertical="^\n--\n$"></section>
+			</div>
+		</div>
+
+		<script src="dist/reveal.js"></script>
+		<script src="plugin/notes/notes.js"></script>
+		<script src="plugin/markdown/markdown.js"></script>
+		<script src="plugin/highlight/highlight.js"></script>
+		<script>
+			// More info about initialization & config:
+			// - https://revealjs.com/initialization/
+			// - https://revealjs.com/config/
+			Reveal.initialize({
+				controls: false,
+				progress: false,
+				hash: true,
+				transition: 'fade',
+
+				plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
+			});
+
+			Reveal.on('slidechanged', event => {
+				const slide = event.currentSlide;
+				const newTheme = slide?.dataset?.theme;
+				if (newTheme) {
+					document.querySelector('html').dataset.theme = newTheme;
+				}
+			});
+		</script>
+	</body>
+</html>
