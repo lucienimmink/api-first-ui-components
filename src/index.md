@@ -147,7 +147,7 @@ Custom elements manifest is an effort to bring together tool owners to standardi
 --
 
 <!-- .slide: data-theme="black" data-background-emoji="👨‍💻"-->
-### Create your component
+### Create 🩻 component
 
 ```TypeScript[0|6-14|15-23|25-31]
 import { html, css, LitElement } from 'lit';
@@ -191,7 +191,7 @@ export class HelloWorld extends LitElement {
 --
 
 <!-- .slide: data-theme="black" data-background-emoji="👩‍💻"-->
-### Document your component
+### Document 🩻 component
 
 ```TypeScript[0|4-7|22-24|29,34]
 import { html, css, LitElement } from 'lit';
