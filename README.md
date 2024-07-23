@@ -17,7 +17,9 @@ Follow these steps to get the presentation up and running on your computer
 
 ### Remote
 
-Visit [some link](https://www.some-link-i-do-not-have-yet) and press `f11` for full-screen mode.
+[![Netlify Status](https://api.netlify.com/api/v1/badges/3d695c81-04b2-4503-aa68-c9e5b4584316/deploy-status)](https://app.netlify.com/sites/api-first-ui-components/deploys)
+
+Visit [api-first-ui-components.netlify.app](https://api-first-ui-components.netlify.app/) and press `f11` for full-screen mode.
 
 ## Edit
 
