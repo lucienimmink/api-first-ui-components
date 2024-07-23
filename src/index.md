@@ -1,30 +1,29 @@
+<!-- .slide: data-theme="black" data-background-emoji="✨"-->
 # API-first UI components
 
-<!-- .slide: data-theme="black" -->
+--
+
+<!-- .slide: data-theme="black" data-background-emoji="🙋"-->
+### Who writes UI components?
 
 --
 
-<!-- .slide: data-theme="black" -->
-### 🙋 Who writes UI components?
+<!-- .slide: data-theme="black" data-background-emoji="👮‍♀️"-->
+### Who has control over all UI?
 
 --
 
-<!-- .slide: data-theme="black" -->
-### 🛂 Who has complete control over the UI?
+<!-- .slide: data-theme="black" data-background-emoji="⌛"-->
+### Who needs to wait till a new component is developed and released?
 
 --
 
-<!-- .slide: data-theme="black" -->
-### ⏱️ Who needs to wait till a new component is developed and released?
-
---
-
-<!-- .slide: data-theme="yellow" -->
+<!-- .slide: data-theme="yellow" data-background-emoji="📎"-->
 ## Lucien Immink
 
 --
 
-<!-- .slide: data-theme="yellow" -->
+<!-- .slide: data-theme="yellow" data-clippy="It looks like you are looking at a consultant, shall we move on?" -->
 ![Lucien Immink](/assets/lucien-2024.jpg)<!-- .element: class="circle" style="max-height: 20vh" -->
 
 ### Principal Consultant @ Team Rockstars IT
@@ -33,7 +32,7 @@
 
 --
 
-<!-- .slide: data-theme="black" -->
+<!-- .slide: data-theme="black" data-background-emoji="👨‍🍳"-->
 ## Menu
 
 - Communication<!-- .element: class="fragment fade-in-then-semi-out" -->
@@ -62,43 +61,42 @@
 
 --
 
-<!-- .slide: data-theme="black" -->
+<!-- .slide: data-theme="black" data-background-emoji="👨‍👩‍👧‍👦"-->
 ## Design First
 
 The entire team can be involved in developing the communication layer:
 <ul>
     <li>Providers <span class="muted">(Design system team)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
     <li>Consumers <span class="muted">(Web team)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
-    <li>Product Owner</li><!-- .element: class="fragment fade-in-then-semi-out" -->
+    <li>Product Owner <span class="muted">(Roadmap)</span></li></li><!-- .element: class="fragment fade-in-then-semi-out" -->
 </ul>
 
 --
 
-<!-- .slide: data-theme="black" -->
+<!-- .slide: data-theme="black" data-background-emoji="🚫"-->
 ## Framework agnostic
 
 _Independent_ of any framework
 
 - No (peer)dependency on React/Angular/Vue/...<!-- .element: class="fragment fade-in-then-semi-out" -->
-- No need to rewrite your own code to use UI component<!-- .element: class="fragment fade-in-then-semi-out" -->
+- No need to rewrite your code to use UI component<!-- .element: class="fragment fade-in-then-semi-out" -->
 - No upgrade dead-locks<!-- .element: class="fragment fade-in-then-semi-out" -->
 
 --
 
-<!-- .slide: data-theme="black" -->
+<!-- .slide: data-theme="black" data-background-emoji="🗹"-->
 ## Web Components
 
 _Independent_ of any framework
 
-- &lt;template&gt;<!-- .element: class="fragment fade-in-then-semi-out" -->
-- &lt;slot&gt;<!-- .element: class="fragment fade-in-then-semi-out" -->
+- &lt;template&gt;, &lt;slot&gt;<!-- .element: class="fragment fade-in-then-semi-out" -->
 - shadow dom<!-- .element: class="fragment fade-in-then-semi-out" -->
 - custom-elements<!-- .element: class="fragment fade-in-then-semi-out" -->
-- ❤️ CSS variables<!-- .element: class="fragment fade-in-then-semi-out" -->
+- part of the web platform<!-- .element: class="fragment fade-in-then-semi-out" -->
 
 --
 
-<!-- .slide: data-theme="black" -->
+<!-- .slide: data-theme="black" data-background-emoji="🧑‍💻"-->
 
 ```html[0|4]
 <!DOCTYPE html>
@@ -116,14 +114,14 @@ _Independent_ of any framework
 
 --
 
-<!-- .slide: data-theme="black" -->
-## Web Components API
+<!-- .slide: data-theme="black" data-background-emoji="📋"-->
+## Web (Components) API
 
 <ul>
-    <li>properties <span class="muted">(input)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
-    <li>events <span class="muted">(output)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
-    <li>css variables <span class="muted">(styling)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
     <li>slots <span class="muted">(placement)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
+    <li>events <span class="muted">(output)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
+    <li>properties <span class="muted">(input)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
+    <li>css (variables) <span class="muted">(styling)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
 </ul>
 
 --
@@ -137,58 +135,51 @@ Custom elements manifest is an effort to bring together tool owners to standardi
 
 --
 
-<!-- .slide: data-theme="black" -->
-## CEM Use cases
+<!-- .slide: data-theme="black" data-background-emoji="🩻" data-clippy="Did you know that paperclips never wear clothes?" -->
+## Skeleton components
 
-- Documentation and demos<!-- .element: class="fragment fade-in-then-semi-out" -->
-- Linting<!-- .element: class="fragment fade-in-then-semi-out" -->
-- Framework integration<!-- .element: class="fragment fade-in-then-semi-out" -->
-- Cataloging<!-- .element: class="fragment fade-in-then-semi-out" -->
-- Testing<!-- .element: class="fragment fade-in-then-semi-out" -->
+- Define slots<!-- .element: class="fragment fade-in-then-semi-out" -->
+- Define events<!-- .element: class="fragment fade-in-then-semi-out" -->
+- Define properties<!-- .element: class="fragment fade-in-then-semi-out" -->
+- Define CSS variables<!-- .element: class="fragment fade-in-then-semi-out" -->
+- In short: Define your API<!-- .element: class="fragment fade-in-then-semi-out" -->
 
 --
 
-<!-- .slide: data-theme="black" -->
-### Document your component
+<!-- .slide: data-theme="black" data-background-emoji="👨‍💻"-->
+### Create your component
 
-```TypeScript[0|4-11|25-27|32]
+```TypeScript[0|6-14|15-23|25-31]
 import { html, css, LitElement } from 'lit';
 import { customElement, property } from 'lit/decorators.js';
-
-/**
- * @tag hello-world HTML like web component
- * 
- * @slot container - Your light-dom elements will be placed here
- * 
- * @cssprop --text-color - Controls the text colour
- * @cssprop --background-color - Controls the background colour
- */
 
 @customElement('hello-world')
 export class HelloWorld extends LitElement {
   static styles = css`
     :host {
-      font-size: 2em;
-      padding: 1em;
+      display: block;
       background-color: var(--background-color, white);
     }
     p {
       color: var(--text-color, black);
     }
   `
-  /**
-   * @attr type - What type of world is it today?
-   */
   @property()
   type = 'wonderful';
 
-  fire() {
-    /** @type {Event} evented - something has happened */
-    this.dispatchEvent(new Event('evented'));
+  private fire() {
+    this.dispatchEvent(new Event('🎁'));
+  }
+  private fire2() {
+    this.dispatchEvent(new Event('💣'));
   }
 
   render() {
-    return html`<p>Hello ${this.type} world</p><slot></slot>`;
+    return html`<p>Hello ${this.type} world</p>
+      <p>
+        <button @click=${this.fire}>👆</button>
+        <button @click=${this.fire2}>👇</button>
+      </p>`;
   }
 }
 ```
@@ -199,36 +190,90 @@ export class HelloWorld extends LitElement {
 
 --
 
-<!-- .slide: data-theme="black" data-block="true" -->
-## Generate and use
+<!-- .slide: data-theme="black" data-background-emoji="👩‍💻"-->
+### Document your component
 
-```bash
-cem analyze
+```TypeScript[0|4-7|22-24|29,34]
+import { html, css, LitElement } from 'lit';
+import { customElement, property } from 'lit/decorators.js';
+
+/**
+ * @cssprop [--text-color=black] - Controls the text colour
+ * @cssprop [--background-color=white] - Controls the background colour
+ */
+
+@customElement('hello-world')
+export class HelloWorld extends LitElement {
+  static styles = css`
+    :host {
+      display: block;
+      font-size: 2em;
+      padding: 1em;
+      background-color: var(--background-color, white);
+    }
+    p {
+      color: var(--text-color, black);
+    }
+  `
+  /**
+   * What type is the world today?
+   */
+  @property()
+  type = 'wonderful';
+
+  private fire() {
+    /** @type {Event} gift - I'm bearing a gift */
+    this.dispatchEvent(new Event('🎁'));
+  }
+
+  privatefire2() {
+    /** @type {Event} bomb - This was a mistake... */
+    this.dispatchEvent(new Event('💣'));
+  }
+
+  render() {
+    return html`<p>Hello ${this.type} world</p>
+      <p>
+        <button @click=${this.fire}>👆</button>
+        <button @click=${this.fire2}>👇</button>
+      </p>`;
+  }
+}
 ```
 
-<api-viewer src="./src/custom-elements.json">API viewer not available</api-viewer>
+<p>
+  <img src="/assets/icons/typescript.svg" class="icon icon-inline" alt=""> my-element.ts
+</p><!-- .element: class="filename" -->
 
 --
 
-<!-- .slide: data-theme="black" -->
+<!-- .slide: data-theme="black" data-block="true" data-background-emoji="🪄"-->
+## Generate and use
+
+<api-viewer src="./src/custom-elements.json" selected="hello-world">API viewer not available</api-viewer>
+
+--
+
+<!-- .slide: data-theme="black" data-background-emoji="💭" data-clippy="It seems like you are having trouble speaking, is that correct?" -->
 ## AaaG
 
 Automation as a Gift<!-- .element: class="fragment fade-in-then-semi-out" -->
 
 --
 
-<!-- .slide: data-theme="black" -->
+<!-- .slide: data-theme="black" data-background-emoji="💡"-->
 ## AaaG examples
 
-- Documentation and demos<!-- .element: class="fragment fade-in-then-semi-out" -->
+- Demos<!-- .element: class="fragment fade-in-then-semi-out" -->
 - Linting<!-- .element: class="fragment fade-in-then-semi-out" -->
-- Framework integration<!-- .element: class="fragment fade-in-then-semi-out" -->
-- Cataloging<!-- .element: class="fragment fade-in-then-semi-out" -->
 - Testing<!-- .element: class="fragment fade-in-then-semi-out" -->
+- Cataloging<!-- .element: class="fragment fade-in-then-semi-out" -->
+- Integration<!-- .element: class="fragment fade-in-then-semi-out" -->
+- Documentation<!-- .element: class="fragment fade-in-then-semi-out" -->
 
 --
 
-<!-- .slide: data-theme="black" -->
+<!-- .slide: data-theme="black" data-background-emoji="🎀"-->
 ## Wrap up
 
 - Communication<!-- .element: class="fragment fade-in-then-semi-out" -->
@@ -239,7 +284,7 @@ Automation as a Gift<!-- .element: class="fragment fade-in-then-semi-out" -->
 
 --
 
-<!-- .slide: data-theme="black" -->
+<!-- .slide: data-theme="black" data-background-emoji="🙏" data-clippy="Don't forget your presentation at Rockstars Valley at 13:45" -->
 ## Thank you
 
 Contact me:

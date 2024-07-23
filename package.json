@@ -9,7 +9,7 @@
     "build": "gulp build",
     "analyze": "cd src && cem analyze --litelement",
     "vite:dev": "vite",
-    "vite:build": "vite build"
+    "vite:build": "npm run analyze && vite build"
   },
   "repository": {
     "type": "git",
@@ -33,6 +33,7 @@
     "@rollup/plugin-node-resolve": "^15.2.3",
     "@rollup/plugin-terser": "^0.4.4",
     "babel-plugin-transform-html-import-to-string": "2.0.0",
+    "clippy-web-component": "^0.0.4",
     "colors": "^1.4.0",
     "core-js": "^3.33.1",
     "fitty": "^2.3.7",

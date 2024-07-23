@@ -5,7 +5,7 @@ export default defineConfig(() => {
   return {
     build: {
       lib: {
-        entry: 'src/hello-world.ts',
+        entry: 'src/components.ts',
         formats: [ 'es' ]
       },
       emptyOutDir: false

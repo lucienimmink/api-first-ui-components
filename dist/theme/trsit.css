@@ -527,59 +527,27 @@ html[data-theme=white] .reveal-viewport {
   background: white;
   margin: 0 auto;
   min-height: 500px;
+  transform: scale(0.9);
 }
 
-/*********************************************
- * Mixins for readability of transitions
- *********************************************/
-/*********************************************
- * SLIDE TRANSITION
- * Aliased 'linear' for backwards compatibility
- *********************************************/
-.reveal .slides > section[data-transition=slide].past,
-.reveal .slides > section[data-transition~=slide-out].past,
-.reveal.slide .slides > section:not([data-transition]).past {
-  transform: none;
+.background-emoji {
+  inset: 0;
+  position: absolute;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  line-height: 0.96;
+  font-size: 80rem;
+  opacity: 0.15;
+  filter: blur(2px);
+  color: var(--r-main-color, yellow);
 }
 
-.reveal .slides > section[data-transition=slide].future,
-.reveal .slides > section[data-transition~=slide-in].future,
-.reveal.slide .slides > section:not([data-transition]).future {
-  transform: none;
-}
-
-.reveal .slides > section > section[data-transition=slide].past,
-.reveal .slides > section > section[data-transition~=slide-out].past,
-.reveal.slide .slides > section > section:not([data-transition]).past {
-  transform: none;
-}
-
-.reveal .slides > section > section[data-transition=slide].future,
-.reveal .slides > section > section[data-transition~=slide-in].future,
-.reveal.slide .slides > section > section:not([data-transition]).future {
-  transform: none;
-}
-
-.reveal .slides > section[data-transition=linear].past,
-.reveal .slides > section[data-transition~=linear-out].past,
-.reveal.linear .slides > section:not([data-transition]).past {
-  transform: none;
-}
-
-.reveal .slides > section[data-transition=linear].future,
-.reveal .slides > section[data-transition~=linear-in].future,
-.reveal.linear .slides > section:not([data-transition]).future {
-  transform: none;
-}
-
-.reveal .slides > section > section[data-transition=linear].past,
-.reveal .slides > section > section[data-transition~=linear-out].past,
-.reveal.linear .slides > section > section:not([data-transition]).past {
-  transform: none;
-}
-
-.reveal .slides > section > section[data-transition=linear].future,
-.reveal .slides > section > section[data-transition~=linear-in].future,
-.reveal.linear .slides > section > section:not([data-transition]).future {
-  transform: none;
+clippy-element {
+  position: absolute;
+  opacity: 0;
+  left: calc(100% - 276px - 50px);
+  top: calc(100% - 368px - 50px);
+  transform: scale(0) translateY(368px);
+  transition: all 1s ease-in-out;
 }

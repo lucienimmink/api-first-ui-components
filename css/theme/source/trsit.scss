@@ -219,71 +219,32 @@ $heading2Size: 2em;
     background: white;
     margin: 0 auto;
 	min-height: 500px;
+	transform: scale(0.9);
 }
 
+.background-emoji {
+	inset: 0;
+	position: absolute;
 
-/*********************************************
- * Mixins for readability of transitions
- *********************************************/
+	display: flex;
+	flex-direction: column-reverse;
+	align-items: center;
 
- @mixin transition-global($style) {
-	.reveal .slides section[data-transition=#{$style}],
-	.reveal.#{$style} .slides section:not([data-transition]) {
-		@content;
-	}
-}
-@mixin transition-stack($style) {
-	.reveal .slides section[data-transition=#{$style}].stack,
-	.reveal.#{$style} .slides section.stack {
-		@content;
-	}
-}
-@mixin transition-horizontal-past($style) {
-	.reveal .slides>section[data-transition=#{$style}].past,
-	.reveal .slides>section[data-transition~=#{$style}-out].past,
-	.reveal.#{$style} .slides>section:not([data-transition]).past {
-		@content;
-	}
-}
-@mixin transition-horizontal-future($style) {
-	.reveal .slides>section[data-transition=#{$style}].future,
-	.reveal .slides>section[data-transition~=#{$style}-in].future,
-	.reveal.#{$style} .slides>section:not([data-transition]).future {
-		@content;
-	}
+	line-height: 0.96;
+
+	font-size: 80rem;
+	opacity: 0.15;
+
+	filter: blur(2px);
+
+	color: var(--r-main-color, yellow);
 }
 
-@mixin transition-vertical-past($style) {
-	.reveal .slides>section>section[data-transition=#{$style}].past,
-	.reveal .slides>section>section[data-transition~=#{$style}-out].past,
-	.reveal.#{$style} .slides>section>section:not([data-transition]).past {
-		@content;
-	}
-}
-@mixin transition-vertical-future($style) {
-	.reveal .slides>section>section[data-transition=#{$style}].future,
-	.reveal .slides>section>section[data-transition~=#{$style}-in].future,
-	.reveal.#{$style} .slides>section>section:not([data-transition]).future {
-		@content;
-	}
-}
-
-/*********************************************
- * SLIDE TRANSITION
- * Aliased 'linear' for backwards compatibility
- *********************************************/
-
- @each $stylename in slide, linear {
-	@include transition-horizontal-past(#{$stylename}) {
-		transform: none;
-	}
-	@include transition-horizontal-future(#{$stylename}) {
-		transform: none;
-	}
-	@include transition-vertical-past(#{$stylename}) {
-		transform: none;
-	}
-	@include transition-vertical-future(#{$stylename}) {
-		transform: none;
-	}
+clippy-element {
+	position: absolute;
+	opacity: 0;
+	left: calc(100% - 276px - 50px);
+	top: calc(100% - 368px - 50px);
+	transform: scale(0) translateY(368px);
+	transition: all 1s ease-in-out;
 }

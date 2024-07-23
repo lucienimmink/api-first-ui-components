@@ -4,6 +4,37 @@
   "modules": [
     {
       "kind": "javascript-module",
+      "path": "components.ts",
+      "declarations": [],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "CatalogItem",
+          "declaration": {
+            "name": "CatalogItem",
+            "module": "components.ts"
+          }
+        },
+        {
+          "kind": "js",
+          "name": "CatalogOverview",
+          "declaration": {
+            "name": "CatalogOverview",
+            "module": "components.ts"
+          }
+        },
+        {
+          "kind": "js",
+          "name": "HelloWorld",
+          "declaration": {
+            "name": "HelloWorld",
+            "module": "components.ts"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
       "path": "hello-world.ts",
       "declarations": [
         {
@@ -22,12 +53,6 @@
               "default": "white"
             }
           ],
-          "slots": [
-            {
-              "description": "Your light-dom elements will be placed here",
-              "name": "container"
-            }
-          ],
           "members": [
             {
               "kind": "field",
@@ -38,6 +63,16 @@
               "default": "'wonderful'",
               "description": "What type is the world today?",
               "attribute": "type"
+            },
+            {
+              "kind": "method",
+              "name": "fire",
+              "privacy": "private"
+            },
+            {
+              "kind": "method",
+              "name": "fire2",
+              "privacy": "private"
             }
           ],
           "events": [
@@ -90,6 +125,225 @@
           "declaration": {
             "name": "HelloWorld",
             "module": "hello-world.ts"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "trsit-catalog-item.ts",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "",
+          "name": "CatalogItem",
+          "cssProperties": [
+            {
+              "description": "Controls the header colour",
+              "name": "--header-color",
+              "default": "black"
+            },
+            {
+              "description": "Controls the text colour",
+              "name": "--text-color",
+              "default": "black"
+            },
+            {
+              "description": "Controls the background colour",
+              "name": "--background-color",
+              "default": "white"
+            }
+          ],
+          "slots": [
+            {
+              "description": "Your light-dom elements will be placed here",
+              "name": "container"
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "productId",
+              "type": {
+                "text": "number"
+              },
+              "default": "-1",
+              "description": "ID of the catalog item",
+              "attribute": "product-id"
+            },
+            {
+              "kind": "field",
+              "name": "isVisible",
+              "type": {
+                "text": "boolean"
+              },
+              "default": "true",
+              "attribute": "is-visible"
+            },
+            {
+              "kind": "method",
+              "name": "_doPurchase",
+              "privacy": "private"
+            }
+          ],
+          "events": [
+            {
+              "name": "purchase",
+              "type": {
+                "text": "Event"
+              },
+              "description": "send intent tu purchase this item"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "product-id",
+              "type": {
+                "text": "number"
+              },
+              "default": "-1",
+              "description": "ID of the catalog item",
+              "fieldName": "productId"
+            },
+            {
+              "name": "is-visible",
+              "type": {
+                "text": "boolean"
+              },
+              "default": "true",
+              "fieldName": "isVisible"
+            }
+          ],
+          "superclass": {
+            "name": "LitElement",
+            "package": "lit"
+          },
+          "tagName": "catalog-item",
+          "customElement": true
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "CatalogItem",
+          "declaration": {
+            "name": "CatalogItem",
+            "module": "trsit-catalog-item.ts"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "catalog-item",
+          "declaration": {
+            "name": "CatalogItem",
+            "module": "trsit-catalog-item.ts"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "trsit-catalog-overview.ts",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "",
+          "name": "CatalogOverview",
+          "cssProperties": [
+            {
+              "description": "Controls the header colour",
+              "name": "--header-color",
+              "default": "black"
+            },
+            {
+              "description": "Controls the text colour",
+              "name": "--text-color",
+              "default": "black"
+            },
+            {
+              "description": "Controls the border colour",
+              "name": "--border-color",
+              "default": "red"
+            },
+            {
+              "description": "Controls the background colour",
+              "name": "--background-color",
+              "default": "white"
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "productIds",
+              "type": {
+                "text": "string"
+              },
+              "default": "\"1,2,3\"",
+              "description": "Which products will we render?",
+              "attribute": "product-ids"
+            },
+            {
+              "kind": "field",
+              "name": "purchases",
+              "type": {
+                "text": "array"
+              },
+              "privacy": "private",
+              "default": "[]"
+            },
+            {
+              "kind": "field",
+              "name": "handlePurchase",
+              "privacy": "private"
+            },
+            {
+              "kind": "method",
+              "name": "isVisible",
+              "privacy": "private",
+              "parameters": [
+                {
+                  "name": "id",
+                  "type": {
+                    "text": "string"
+                  }
+                }
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "name": "product-ids",
+              "type": {
+                "text": "string"
+              },
+              "default": "\"1,2,3\"",
+              "description": "Which products will we render?",
+              "fieldName": "productIds"
+            }
+          ],
+          "superclass": {
+            "name": "LitElement",
+            "package": "lit"
+          },
+          "tagName": "catalog-overview",
+          "customElement": true
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "CatalogOverview",
+          "declaration": {
+            "name": "CatalogOverview",
+            "module": "trsit-catalog-overview.ts"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "catalog-overview",
+          "declaration": {
+            "name": "CatalogOverview",
+            "module": "trsit-catalog-overview.ts"
           }
         }
       ]
