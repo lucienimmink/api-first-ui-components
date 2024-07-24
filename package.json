@@ -99,5 +99,9 @@
       "no-unused-expressions": 0
     }
   },
-  "homepage": "https://github.com/lucienimmink/api-first-ui-components#readme"
+  "homepage": "https://github.com/lucienimmink/api-first-ui-components#readme",
+  "volta": {
+    "node": "20.15.1",
+    "npm": "10.8.2"
+  }
 }
