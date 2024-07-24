@@ -6,7 +6,7 @@
   "scripts": {
     "test": "gulp test",
     "start": "gulp serve",
-    "build": "gulp build",
+    "build": "gulp build && npm run vite:build",
     "analyze": "cd src && cem analyze --litelement",
     "vite:dev": "vite",
     "vite:build": "npm run analyze && vite build"
