@@ -46,6 +46,8 @@ html * {
 
 .reveal-viewport {
   background: #fdf6e3;
+}
+.reveal-viewport {
   background-color: var(--r-background-color);
 }
 
