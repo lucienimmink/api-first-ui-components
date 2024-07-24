@@ -64,7 +64,7 @@
 <!-- .slide: data-theme="black" data-background-emoji="👨‍👩‍👧‍👦"-->
 ## Design First
 
-The entire team can be involved in developing the communication layer:
+All stakeholders _can_ be involved in developing the communication layer:
 <ul>
     <li>Providers <span class="muted">(Design system team)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
     <li>Consumers <span class="muted">(Web team)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
