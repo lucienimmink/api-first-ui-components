@@ -1,27 +1,27 @@
 <!-- .slide: data-theme="black" data-background-emoji="✨"-->
 # API-first UI components
 
---
+---
 
 <!-- .slide: data-theme="black" data-background-emoji="🙋"-->
 ### Who writes UI components?
 
---
+---
 
 <!-- .slide: data-theme="black" data-background-emoji="👮‍♀️"-->
 ### Who has control over all UI?
 
---
+---
 
 <!-- .slide: data-theme="black" data-background-emoji="⌛"-->
 ### Who needs to wait till a new component is developed and released?
 
---
+---
 
 <!-- .slide: data-theme="yellow" data-background-emoji="📎"-->
 ## Lucien Immink
 
---
+---
 
 <!-- .slide: data-theme="yellow" data-clippy="It looks like you are looking at a consultant, shall we move on?" -->
 ![Lucien Immink](/assets/lucien-2024.jpg)<!-- .element: class="circle" style="max-height: 20vh" -->
@@ -30,7 +30,7 @@
 
 #### Google Developer Expert
 
---
+---
 
 <!-- .slide: data-theme="black" data-background-emoji="👨‍🍳"-->
 ## Menu
@@ -41,25 +41,25 @@
 - Custom Elements Manifest<!-- .element: class="fragment fade-in-then-semi-out" -->
 - AaaG<!-- .element: class="fragment fade-in-then-semi-out" -->
 
---
+---
 
 <!-- .slide: data-theme="black" -->
 
 ![communication](/assets/law-of-communication.svg)
 
---
+---
 
 <!-- .slide: data-theme="black" -->
 
 ![communication](/assets/comms-server.svg)
 
---
+---
 
 <!-- .slide: data-theme="black" -->
 
 ![communication](/assets/comms-components.svg)
 
---
+---
 
 <!-- .slide: data-theme="black" data-background-emoji="👨‍👩‍👧‍👦"-->
 ## Design First
@@ -71,7 +71,7 @@ All stakeholders _can_ be involved in developing the communication layer:
     <li>Product Owner <span class="muted">(Roadmap)</span></li></li><!-- .element: class="fragment fade-in-then-semi-out" -->
 </ul>
 
---
+---
 
 <!-- .slide: data-theme="black" data-background-emoji="🚫"-->
 ## Framework agnostic
@@ -82,7 +82,7 @@ _Independent_ of any framework
 - No need to rewrite your code to use UI component<!-- .element: class="fragment fade-in-then-semi-out" -->
 - No upgrade dead-locks<!-- .element: class="fragment fade-in-then-semi-out" -->
 
---
+---
 
 <!-- .slide: data-theme="black" data-background-emoji="🗹"-->
 ## Web Components
@@ -94,7 +94,7 @@ _Independent_ of any framework
 - custom-elements<!-- .element: class="fragment fade-in-then-semi-out" -->
 - part of the web platform<!-- .element: class="fragment fade-in-then-semi-out" -->
 
---
+---
 
 <!-- .slide: data-theme="black" data-background-emoji="🧑‍💻"-->
 
@@ -112,7 +112,7 @@ _Independent_ of any framework
   <img src="/assets/icons/html.svg" class="icon icon-inline" alt=""> index.html
 </p><!-- .element: class="filename" -->
 
---
+---
 
 <!-- .slide: data-theme="black" data-background-emoji="📋"-->
 ## Web (Components) API
@@ -124,7 +124,7 @@ _Independent_ of any framework
     <li>css (variables) <span class="muted">(styling)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
 </ul>
 
---
+---
 
 <!-- .slide: data-theme="black" -->
 ### Custom elements manifest (CEM)
@@ -133,7 +133,7 @@ Many tools need some machine-readable descriptions of custom elements: IDEs, doc
 
 Custom elements manifest is an effort to bring together tool owners to standardize on a common specification for a description format.<!-- .element: class="fragment fade-in-then-semi-out" -->
 
---
+---
 
 <!-- .slide: data-theme="black" data-background-emoji="🩻" data-clippy="Did you know that paperclips never wear clothes?" -->
 ## Skeleton components
@@ -144,7 +144,7 @@ Custom elements manifest is an effort to bring together tool owners to standardi
 - Define CSS variables<!-- .element: class="fragment fade-in-then-semi-out" -->
 - In short: Define your API<!-- .element: class="fragment fade-in-then-semi-out" -->
 
---
+---
 
 <!-- .slide: data-theme="black" data-background-emoji="👨‍💻"-->
 ### Create 🩻 component
@@ -188,7 +188,7 @@ export class HelloWorld extends LitElement {
   <img src="/assets/icons/typescript.svg" class="icon icon-inline" alt=""> my-element.ts
 </p><!-- .element: class="filename" -->
 
---
+---
 
 <!-- .slide: data-theme="black" data-background-emoji="👩‍💻"-->
 ### Document 🩻 component
@@ -245,21 +245,21 @@ export class HelloWorld extends LitElement {
   <img src="/assets/icons/typescript.svg" class="icon icon-inline" alt=""> my-element.ts
 </p><!-- .element: class="filename" -->
 
---
+---
 
 <!-- .slide: data-theme="black" data-block="true" data-background-emoji="🪄"-->
 ## Generate and use
 
 <api-viewer src="./src/custom-elements.json" selected="hello-world">API viewer not available</api-viewer>
 
---
+---
 
 <!-- .slide: data-theme="black" data-background-emoji="💭" data-clippy="It seems like you are having trouble speaking, is that correct?" -->
 ## AaaG
 
 Automation as a Gift<!-- .element: class="fragment fade-in-then-semi-out" -->
 
---
+---
 
 <!-- .slide: data-theme="black" data-background-emoji="💡"-->
 ## AaaG examples
@@ -271,7 +271,7 @@ Automation as a Gift<!-- .element: class="fragment fade-in-then-semi-out" -->
 - Integration<!-- .element: class="fragment fade-in-then-semi-out" -->
 - Documentation<!-- .element: class="fragment fade-in-then-semi-out" -->
 
---
+---
 
 <!-- .slide: data-theme="black" data-background-emoji="🎀"-->
 ## Wrap up
@@ -282,7 +282,7 @@ Automation as a Gift<!-- .element: class="fragment fade-in-then-semi-out" -->
 - Custom Elements Manifest<!-- .element: class="fragment fade-in-then-semi-out" -->
 - AaaG<!-- .element: class="fragment fade-in-then-semi-out" -->
 
---
+---
 
 <!-- .slide: data-theme="black" data-background-emoji="🙏" data-clippy="Don't forget your presentation at Rockstars Valley at 13:45" -->
 ## Thank you
