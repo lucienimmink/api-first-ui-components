@@ -35,7 +35,7 @@
     },
     {
       "kind": "javascript-module",
-      "path": "hello-world.ts",
+      "path": "components/hello-world.ts",
       "declarations": [
         {
           "kind": "class",
@@ -116,7 +116,7 @@
           "name": "HelloWorld",
           "declaration": {
             "name": "HelloWorld",
-            "module": "hello-world.ts"
+            "module": "components/hello-world.ts"
           }
         },
         {
@@ -124,14 +124,14 @@
           "name": "hello-world",
           "declaration": {
             "name": "HelloWorld",
-            "module": "hello-world.ts"
+            "module": "components/hello-world.ts"
           }
         }
       ]
     },
     {
       "kind": "javascript-module",
-      "path": "trsit-catalog-item.ts",
+      "path": "components/trsit-catalog-item.ts",
       "declarations": [
         {
           "kind": "class",
@@ -228,7 +228,7 @@
           "name": "CatalogItem",
           "declaration": {
             "name": "CatalogItem",
-            "module": "trsit-catalog-item.ts"
+            "module": "components/trsit-catalog-item.ts"
           }
         },
         {
@@ -236,14 +236,14 @@
           "name": "catalog-item",
           "declaration": {
             "name": "CatalogItem",
-            "module": "trsit-catalog-item.ts"
+            "module": "components/trsit-catalog-item.ts"
           }
         }
       ]
     },
     {
       "kind": "javascript-module",
-      "path": "trsit-catalog-overview.ts",
+      "path": "components/trsit-catalog-overview.ts",
       "declarations": [
         {
           "kind": "class",
@@ -335,7 +335,7 @@
           "name": "CatalogOverview",
           "declaration": {
             "name": "CatalogOverview",
-            "module": "trsit-catalog-overview.ts"
+            "module": "components/trsit-catalog-overview.ts"
           }
         },
         {
@@ -343,14 +343,14 @@
           "name": "catalog-overview",
           "declaration": {
             "name": "CatalogOverview",
-            "module": "trsit-catalog-overview.ts"
+            "module": "components/trsit-catalog-overview.ts"
           }
         }
       ]
     },
     {
       "kind": "javascript-module",
-      "path": "clippy/animations.ts",
+      "path": "components/clippy/animations.ts",
       "declarations": [
         {
           "kind": "class",
@@ -376,14 +376,14 @@
           "name": "AnimationStates",
           "declaration": {
             "name": "AnimationStates",
-            "module": "clippy/animations.ts"
+            "module": "components/clippy/animations.ts"
           }
         }
       ]
     },
     {
       "kind": "javascript-module",
-      "path": "clippy/animator.ts",
+      "path": "components/clippy/animator.ts",
       "declarations": [
         {
           "kind": "class",
@@ -743,14 +743,14 @@
           "name": "Animator",
           "declaration": {
             "name": "Animator",
-            "module": "clippy/animator.ts"
+            "module": "components/clippy/animator.ts"
           }
         }
       ]
     },
     {
       "kind": "javascript-module",
-      "path": "clippy/balloon.ts",
+      "path": "components/clippy/balloon.ts",
       "declarations": [
         {
           "kind": "class",
@@ -905,14 +905,14 @@
           "name": "balloon-element",
           "declaration": {
             "name": "BalloonElement",
-            "module": "clippy/balloon.ts"
+            "module": "components/clippy/balloon.ts"
           }
         }
       ]
     },
     {
       "kind": "javascript-module",
-      "path": "clippy/balloonstyles.ts",
+      "path": "components/clippy/balloonstyles.ts",
       "declarations": [
         {
           "kind": "variable",
@@ -926,14 +926,14 @@
           "name": "balloonStyles",
           "declaration": {
             "name": "balloonStyles",
-            "module": "clippy/balloonstyles.ts"
+            "module": "components/clippy/balloonstyles.ts"
           }
         }
       ]
     },
     {
       "kind": "javascript-module",
-      "path": "clippy/clippy.ts",
+      "path": "components/clippy/clippy.ts",
       "declarations": [
         {
           "kind": "class",
@@ -1280,7 +1280,7 @@
           "name": "ClippyElement",
           "declaration": {
             "name": "ClippyElement",
-            "module": "clippy/clippy.ts"
+            "module": "components/clippy/clippy.ts"
           }
         },
         {
@@ -1288,14 +1288,14 @@
           "name": "clippy-element",
           "declaration": {
             "name": "ClippyElement",
-            "module": "clippy/clippy.ts"
+            "module": "components/clippy/clippy.ts"
           }
         }
       ]
     },
     {
       "kind": "javascript-module",
-      "path": "clippy/loader.ts",
+      "path": "components/clippy/loader.ts",
       "declarations": [
         {
           "kind": "class",
@@ -1347,14 +1347,14 @@
           "name": "Loader",
           "declaration": {
             "name": "Loader",
-            "module": "clippy/loader.ts"
+            "module": "components/clippy/loader.ts"
           }
         }
       ]
     },
     {
       "kind": "javascript-module",
-      "path": "clippy/queue.ts",
+      "path": "components/clippy/queue.ts",
       "declarations": [
         {
           "kind": "class",
@@ -1429,14 +1429,14 @@
           "name": "Queue",
           "declaration": {
             "name": "Queue",
-            "module": "clippy/queue.ts"
+            "module": "components/clippy/queue.ts"
           }
         }
       ]
     },
     {
       "kind": "javascript-module",
-      "path": "clippy/styles.ts",
+      "path": "components/clippy/styles.ts",
       "declarations": [
         {
           "kind": "variable",
@@ -1450,7 +1450,7 @@
           "name": "agentStyles",
           "declaration": {
             "name": "agentStyles",
-            "module": "clippy/styles.ts"
+            "module": "components/clippy/styles.ts"
           }
         }
       ]

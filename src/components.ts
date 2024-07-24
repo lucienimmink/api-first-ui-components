@@ -1,7 +1,7 @@
-import { CatalogItem } from "./trsit-catalog-item";
-import { CatalogOverview } from "./trsit-catalog-overview";
-import { HelloWorld } from "./hello-world";
+import { CatalogItem } from "./components/trsit-catalog-item";
+import { CatalogOverview } from "./components/trsit-catalog-overview";
+import { HelloWorld } from "./components/hello-world";
 
-import "./clippy/clippy";
+import "./components/clippy/clippy";
 
 export { CatalogItem, CatalogOverview, HelloWorld};
