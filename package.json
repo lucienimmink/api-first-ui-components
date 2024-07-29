@@ -9,7 +9,8 @@
     "build": "gulp build && npm run vite:build",
     "analyze": "cd src && cem analyze --litelement",
     "vite:dev": "vite",
-    "vite:build": "npm run analyze && vite build"
+    "vite:build": "npm run analyze && vite build",
+    "generate": "skeleton-component-generator --cem=./src/custom-elements.json --gen=./dist/generated-components"
   },
   "repository": {
     "type": "git",
@@ -24,6 +25,7 @@
     "node": ">=18.0.0"
   },
   "devDependencies": {
+    "@addasoft/skeleton-component-generator": "^1.0.1",
     "@babel/core": "^7.23.2",
     "@babel/eslint-parser": "^7.22.15",
     "@babel/preset-env": "^7.23.2",
@@ -50,6 +52,7 @@
     "lit": "^3.1.4",
     "marked": "^4.3.0",
     "node-qunit-puppeteer": "^2.1.2",
+    "prettier": "^3.3.3",
     "qunit": "^2.20.0",
     "rollup": "^4.1.5",
     "sass": "^1.69.5",

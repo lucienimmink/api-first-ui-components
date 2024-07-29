@@ -1,54 +1,77 @@
-import { html, css, LitElement } from 'lit';
-import { customElement, property } from 'lit/decorators.js';
+import { html, css, LitElement } from "lit"
+import { customElement, property } from "lit/decorators.js"
 
 /**
- * @slot container - Your light-dom elements will be placed here
- * 
- * @cssprop [--header-color=black] - Controls the header colour
- * @cssprop [--text-color=black] - Controls the text colour
- * @cssprop [--background-color=white] - Controls the background colour
- */
 
-@customElement('catalog-item')
+
+* @slot container - Your light-dom elements will be placed here
+
+
+* @cssprop [--text-color=black] - Controls the text colour
+
+*/
+
+@customElement("catalog-item")
 export class CatalogItem extends LitElement {
   static styles = css`
+    h1,
+    h2 {
+      margin: 0;
+    }
+    ul {
+      margin: 0;
+    }
     :host {
-      display: block;
-      background-color: var(--background-color, white);
-    }
-    h1 {
-      color: var(--header-color, black);
-      margin:0;
-    }
-    p {
-      color: var(--text-color, black);
+      --text-color: var(--text-color, black);
     }
   `
-  /**
-   * ID of the catalog item
-   */
-  @property({ type: Number, attribute: 'product-id' })
-  productId = -1;
 
-  @property({ type: Boolean, attribute: 'is-visible'})
-  isVisible = true;
+  /** ID of the catalog item */
+  @property({ type: Number, attribute: "product-id" })
+  productId = -1
+  /** undefined */
+  @property({ type: Boolean, attribute: "is-visible" })
+  isVisible = true
 
-  private _doPurchase() {
+  /** Write function that dispatches the event purchase */
+  private eventFunctionpurchase() {
     /** @type {Event} send intent tu purchase this item */
-    this.dispatchEvent(new CustomEvent('purchase', { detail: { productId: this.productId }}));
+    this.dispatchEvent(new Event("purchase"))
   }
+
   render() {
     return html`
-      <h1>Product details</h1>
-      <p>
-        Product ID: ${this.productId} <br>
-        is product visible: ${this.isVisible} <br>
-      </p>
-      <p>
-        slot: container <br>
-        <slot name="container"></slot>
-      </p>
-      <button @click=${this._doPurchase}>Buy now</button>
-    `;
+      <h1>CatalogItem - &lt;catalog-item&gt;&lt;/catalog-item&gt;</h1>
+
+      <h2>CSS variables</h2>
+      <ul>
+        <li>
+          <span style="color: var(--text-color, black)"
+            >current text-color: --text-color default value: black</span
+          >
+        </li>
+      </ul>
+
+      <h2>Attributes</h2>
+      <ul>
+        <li>productId = ${this.productId}</li>
+        <li>isVisible = ${this.isVisible}</li>
+      </ul>
+
+      <h2>Events</h2>
+      <ul>
+        <li>
+          <button @click=${this.eventFunctionpurchase}>trigger purchase</button>
+        </li>
+      </ul>
+
+      <h2>Slots</h2>
+      <ul>
+        <li>
+          Slot container (Your light-dom elements will be placed here):
+          <slot name="container"></slot>
+        </li>
+      </ul>
+    `
   }
 }

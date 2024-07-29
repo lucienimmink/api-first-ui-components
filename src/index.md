@@ -151,39 +151,63 @@ Custom elements manifest is an effort to bring together tool owners to standardi
 <!-- .slide: data-theme="black" data-background-emoji="👨‍💻"-->
 ### Create 🩻 component
 
-```TypeScript[0|6-14|15-23|25-31]
-import { html, css, LitElement } from 'lit';
-import { customElement, property } from 'lit/decorators.js';
+```TypeScript[0|6-11|13-22|24-53]
+import { html, css, LitElement } from "lit"
+import { customElement, property } from "lit/decorators.js"
 
-@customElement('hello-world')
+@customElement("hello-world")
 export class HelloWorld extends LitElement {
   static styles = css`
     :host {
-      display: block;
-      background-color: var(--background-color, white);
-    }
-    p {
       color: var(--text-color, black);
+      background-color: var(--background-color, red);
     }
   `
-  @property()
-  type = 'wonderful';
 
-  private fire() {
-    this.dispatchEvent(new Event('🎁'));
+  @property()
+  type = "wonderful"
+
+  private eventFunctionGift() {
+    this.dispatchEvent(new Event("Gift"))
   }
-  private fire2() {
-    this.dispatchEvent(new Event('💣'));
+
+  private eventFunctionBomb() {
+    this.dispatchEvent(new Event("Bomb"))
   }
 
   render() {
-    return html`<p>Hello ${this.type} world</p>
-      <p>
-        <button @click=${this.fire}>👆</button>
-        <button @click=${this.fire2}>👇</button>
-      </p>`;
+    return html`
+      <h1>HelloWorld - &lt;hello-world&gt;&lt;/hello-world&gt;</h1>
+      <p>Hello generated world! Click for a gift or a bomb</p>
+
+      <h2>CSS variables</h2>
+      <ul>
+        <li>
+          <span style="color: var(--text-color, black)"
+            >current text-color: --text-color default value: black</span
+          >
+        </li>
+        <li>
+          <span style="color: var(--background-color, red)"
+            >current text-color: --background-color default value: red</span
+          >
+        </li>
+      </ul>
+
+      <h2>Attributes</h2>
+      <ul>
+        <li>type = ${this.type}</li>
+      </ul>
+
+      <h2>Events</h2>
+      <ul>
+        <li><button @click=${this.eventFunctionGift}>trigger Gift</button></li>
+        <li><button @click=${this.eventFunctionBomb}>trigger Bomb</button></li>
+      </ul>
+    `
   }
 }
+
 ```
 
 <p>
@@ -195,52 +219,75 @@ export class HelloWorld extends LitElement {
 <!-- .slide: data-theme="black" data-background-emoji="👩‍💻"-->
 ### Document 🩻 component
 
-```TypeScript[0|4-7|22-24|29,34]
-import { html, css, LitElement } from 'lit';
-import { customElement, property } from 'lit/decorators.js';
+```TypeScript[0|4-9|20,24,26,30,32]
+import { html, css, LitElement } from "lit"
+import { customElement, property } from "lit/decorators.js"
 
 /**
- * @cssprop [--text-color=black] - Controls the text colour
- * @cssprop [--background-color=white] - Controls the background colour
- */
+* Hello generated world! Click for a gift or a bomb
+*
+* @cssprop [--text-color=black] - Controls the text colour
+* @cssprop [--background-color=red] - Controls the background colour
+*/
 
-@customElement('hello-world')
+@customElement("hello-world")
 export class HelloWorld extends LitElement {
   static styles = css`
     :host {
-      display: block;
-      font-size: 2em;
-      padding: 1em;
-      background-color: var(--background-color, white);
-    }
-    p {
       color: var(--text-color, black);
+      background-color: var(--background-color, red);
     }
   `
-  /**
-   * What type is the world today?
-   */
-  @property()
-  type = 'wonderful';
 
-  private fire() {
+  /** What type is the world today? */
+  @property()
+  type = "wonderful"
+
+  /** Write function that dispatches the event Gift */
+  private eventFunctionGift() {
     /** @type {Event} gift - I'm bearing a gift */
-    this.dispatchEvent(new Event('🎁'));
+    this.dispatchEvent(new Event("Gift"))
   }
 
-  privatefire2() {
+  /** Write function that dispatches the event Bomb */
+  private eventFunctionBomb() {
     /** @type {Event} bomb - This was a mistake... */
-    this.dispatchEvent(new Event('💣'));
+    this.dispatchEvent(new Event("Bomb"))
   }
 
   render() {
-    return html`<p>Hello ${this.type} world</p>
-      <p>
-        <button @click=${this.fire}>👆</button>
-        <button @click=${this.fire2}>👇</button>
-      </p>`;
+    return html`
+      <h1>HelloWorld - &lt;hello-world&gt;&lt;/hello-world&gt;</h1>
+      <p>Hello generated world! Click for a gift or a bomb</p>
+
+      <h2>CSS variables</h2>
+      <ul>
+        <li>
+          <span style="color: var(--text-color, black)"
+            >current text-color: --text-color default value: black</span
+          >
+        </li>
+        <li>
+          <span style="color: var(--background-color, red)"
+            >current text-color: --background-color default value: red</span
+          >
+        </li>
+      </ul>
+
+      <h2>Attributes</h2>
+      <ul>
+        <li>type = ${this.type}</li>
+      </ul>
+
+      <h2>Events</h2>
+      <ul>
+        <li><button @click=${this.eventFunctionGift}>trigger Gift</button></li>
+        <li><button @click=${this.eventFunctionBomb}>trigger Bomb</button></li>
+      </ul>
+    `
   }
 }
+
 ```
 
 <p>
@@ -270,6 +317,7 @@ Automation as a Gift<!-- .element: class="fragment fade-in-then-semi-out" -->
 - Linting<!-- .element: class="fragment fade-in-then-semi-out" -->
 - Testing<!-- .element: class="fragment fade-in-then-semi-out" -->
 - Cataloging<!-- .element: class="fragment fade-in-then-semi-out" -->
+- Generation<!-- .element: class="fragment fade-in-then-semi-out" -->
 - Integration<!-- .element: class="fragment fade-in-then-semi-out" -->
 - Documentation<!-- .element: class="fragment fade-in-then-semi-out" -->
 
