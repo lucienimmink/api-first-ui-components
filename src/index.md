@@ -137,6 +137,16 @@ Custom elements manifest is an effort to bring together tool owners to standardi
 
 ---
 
+<!-- .slide: data-theme="black" data-background-emoji="🤔" -->
+## API-first or not to API-first
+
+<ul>
+    <li>Write CEM first <span class="muted">or</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
+    <li>Write skeleton component to generate CEM</li><!-- .element: class="fragment fade-in-then-semi-out" -->
+</ul>
+
+---
+
 <!-- .slide: data-theme="black" data-background-emoji="🩻" data-clippy="Did you know that paperclips never wear clothes?" -->
 ## Skeleton components
 
@@ -211,7 +221,7 @@ export class HelloWorld extends LitElement {
 ```
 
 <p>
-  <img src="/assets/icons/typescript.svg" class="icon icon-inline" alt=""> my-element.ts
+  <img src="/assets/icons/typescript.svg" class="icon icon-inline" alt=""> hello-world.ts
 </p><!-- .element: class="filename" -->
 
 ---
@@ -291,7 +301,7 @@ export class HelloWorld extends LitElement {
 ```
 
 <p>
-  <img src="/assets/icons/typescript.svg" class="icon icon-inline" alt=""> my-element.ts
+  <img src="/assets/icons/typescript.svg" class="icon icon-inline" alt=""> hello-world.ts
 </p><!-- .element: class="filename" -->
 
 ---
@@ -330,6 +340,7 @@ Automation as a Gift<!-- .element: class="fragment fade-in-then-semi-out" -->
     <li><a href="https://lit.dev">lit.dev</a> <span class="muted">(web component library)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
     <li><a href="https://custom-elements-manifest.open-wc.org/">custom-elements-manifest.open-wc.org</a> <span class="muted">(CEM)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
     <li><a href="https://custom-elements-manifest.open-wc.org/analyzer/plugins/intro/">custom-elements-manifest.open-wc.org/analyzer/plugins/intro/</a> <span class="muted">(AaaG)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
+    <li><a href="https://github.com/lucienimmink/skeleton-component-generator">skeleton-component-generator</a> <span class="muted">(AaaG - pure API-frist)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
     <li><a href="https://api-first-ui-components.netlify.app/">api-first-ui-components.netlify.app</a> <span class="muted">(this presentation)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
 </ul>
 
