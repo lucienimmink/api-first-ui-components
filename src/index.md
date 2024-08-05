@@ -1,7 +1,7 @@
 <!-- .slide: data-theme="black" data-background-emoji="✨"-->
 # API-first UI components
 
-<span>🌐 [api-first-ui-components.netlify.app](https://api-first-ui-components.netlify.app/)</span><!-- .element: class="fragment fade-in-then-semi-out" -->
+<span>🌐 [api-first-ui-components.netlify.app](https://api-first-ui-components.netlify.app/)</span>
 
 ---
 
@@ -70,7 +70,7 @@ All stakeholders _can_ be involved in developing the communication layer:
 <ul>
     <li>Providers <span class="muted">(Design system team)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
     <li>Consumers <span class="muted">(Web team)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
-    <li>Product Owner <span class="muted">(Roadmap)</span></li></li><!-- .element: class="fragment fade-in-then-semi-out" -->
+    <li>Roadmaps <span class="muted">(Product Owners)</span></li></li><!-- .element: class="fragment fade-in-then-semi-out" -->
 </ul>
 
 ---
@@ -120,9 +120,9 @@ _Independent_ of any framework
 ## Web (Components) API
 
 <ul>
-    <li>slots <span class="muted">(placement)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
-    <li>events <span class="muted">(output)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
     <li>properties <span class="muted">(input)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
+    <li>events <span class="muted">(output)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
+    <li>slots <span class="muted">(placement)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
     <li>css (variables) <span class="muted">(styling)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
 </ul>
 
@@ -150,9 +150,9 @@ Custom elements manifest is an effort to bring together tool owners to standardi
 <!-- .slide: data-theme="black" data-background-emoji="🩻" data-clippy="Did you know that paperclips never wear clothes?" -->
 ## Skeleton components
 
-- Define slots<!-- .element: class="fragment fade-in-then-semi-out" -->
-- Define events<!-- .element: class="fragment fade-in-then-semi-out" -->
 - Define properties<!-- .element: class="fragment fade-in-then-semi-out" -->
+- Define events<!-- .element: class="fragment fade-in-then-semi-out" -->
+- Define slots<!-- .element: class="fragment fade-in-then-semi-out" -->
 - Define CSS variables<!-- .element: class="fragment fade-in-then-semi-out" -->
 - In short: Define your API<!-- .element: class="fragment fade-in-then-semi-out" -->
 
