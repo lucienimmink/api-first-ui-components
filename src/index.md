@@ -340,7 +340,7 @@ Automation as a Gift<!-- .element: class="fragment fade-in-then-semi-out" -->
     <li><a href="https://lit.dev">lit.dev</a> <span class="muted">(web component library)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
     <li><a href="https://custom-elements-manifest.open-wc.org/">custom-elements-manifest.open-wc.org</a> <span class="muted">(CEM)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
     <li><a href="https://custom-elements-manifest.open-wc.org/analyzer/plugins/intro/">custom-elements-manifest.open-wc.org/analyzer/plugins/intro/</a> <span class="muted">(AaaG)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
-    <li><a href="https://github.com/lucienimmink/skeleton-component-generator">skeleton-component-generator</a> <span class="muted">(AaaG - pure API-frist)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
+    <li><a href="https://github.com/lucienimmink/skeleton-component-generator">skeleton-component-generator</a> <span class="muted">(AaaG - pure API-first)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
     <li><a href="https://api-first-ui-components.netlify.app/">api-first-ui-components.netlify.app</a> <span class="muted">(this presentation)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
 </ul>
 
