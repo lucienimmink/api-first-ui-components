@@ -357,7 +357,7 @@ Automation as a Gift<!-- .element: class="fragment fade-in-then-semi-out" -->
 
 ---
 
-<!-- .slide: data-theme="black" data-background-emoji="🙏" data-clippy="Don't forget your presentation at Rockstars Valley at 13:45" -->
+<!-- .slide: data-theme="black" data-background-emoji="🙏" data-clipppy="Don't forget your presentation at Rockstars Valley at 13:45" -->
 ## Thank you
 
 Contact me:
