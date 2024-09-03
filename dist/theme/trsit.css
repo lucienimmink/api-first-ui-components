@@ -49,29 +49,30 @@ section.has-light-background, section.has-light-background h1, section.has-light
   --r-overlay-element-fg-color: 0, 0, 0;
 }
 
-html[data-theme=yellow] .reveal-viewport {
-  background: #FFE000;
-  --r-link-color: black;
-  --r-main-color: black;
-  --r-heading-color: black;
+.reveal-viewport {
+  --trsit-black: black;
+  --trsit-yellow: #FFE000;
 }
-html[data-theme=blue] .reveal-viewport {
-  background: #0017ee;
-  --r-link-color: white;
-  --r-main-color: white;
-  --r-heading-color: white;
+html[data-theme=yellow] .reveal-viewport {
+  --r-background-color: var(--trsit-yellow);
+  --r-link-color: var(--trsit-black);
+  --r-main-color: var(--trsit-black);
+  --r-heading-color: var(--trsit-black);
 }
 html[data-theme=black] .reveal-viewport {
-  background: black;
-  --r-link-color: #FFE000;
-  --r-main-color: #FFE000;
-  --r-heading-color: #FFE000;
+  --r-link-color: var(--trsit-yellow);
+  --r-main-color: var(--trsit-yellow);
+  --r-heading-color: var(--trsit-yellow);
+  --r-background-color: var(--trsit-black);
 }
 html[data-theme=white] .reveal-viewport {
-  background: white;
-  --r-link-color: black ;
-  --r-main-color: black;
-  --r-heading-color: black;
+  --r-link-color: var(--trsit-black);
+  --r-main-color: var(--trsit-black);
+  --r-heading-color: var(--trsit-black);
+  --r-background-color: white;
+}
+html .reveal-viewport {
+  background-color: var(--r-background-color);
 }
 .reveal-viewport {
   background-color: var(--r-background-color);
@@ -390,8 +391,9 @@ html[data-theme=white] .reveal-viewport {
   }
 }
 .reveal {
-  --r-background-color: rgb(60 60 60);
   --r-muted-color: rgb(196,196,196);
+  --r-selection-color: var(--r-background-color);
+  --r-selection-background-color: var(--r-heading-color);
 }
 .reveal h1 {
   font-weight: bold;
@@ -537,7 +539,7 @@ html[data-theme=white] .reveal-viewport {
   flex-direction: column-reverse;
   align-items: center;
   line-height: 0.96;
-  font-size: 66rem;
+  font-size: 100vh;
   opacity: 0.15;
   filter: blur(2px);
   color: var(--r-main-color, yellow);

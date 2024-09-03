@@ -38,29 +38,29 @@ $heading2Size: 2em;
 
 // Background generator
 @mixin bodyBackground() {
+	--trsit-black: black;
+	--trsit-yellow: #FFE000;
+	
 	html[data-theme="yellow"] & {
-		background: #FFE000;
-		--r-link-color: black;
-		--r-main-color: black;
-		--r-heading-color: black;
-	}
-	html[data-theme="blue"] & {
-		background: #0017ee;
-		--r-link-color: white;
-		--r-main-color: white;
-		--r-heading-color: white;
+		--r-background-color: var(--trsit-yellow);
+		--r-link-color: var(--trsit-black);
+		--r-main-color: var(--trsit-black);
+		--r-heading-color: var(--trsit-black);
 	}
 	html[data-theme="black"] & {
-		background: black;
-		--r-link-color: #FFE000;
-		--r-main-color: #FFE000;
-		--r-heading-color: #FFE000;
+		--r-link-color: var(--trsit-yellow);
+		--r-main-color: var(--trsit-yellow);
+		--r-heading-color: var(--trsit-yellow);
+		--r-background-color: var(--trsit-black);
 	}
 	html[data-theme="white"] & {
-		background: white;
-		--r-link-color: black ;
-		--r-main-color: black;
-		--r-heading-color: black;
+		--r-link-color: var(--trsit-black);
+		--r-main-color: var(--trsit-black);
+		--r-heading-color: var(--trsit-black);
+		--r-background-color: white;
+	}
+	html & {
+		background-color: var(--r-background-color);
 	}
 }
 
@@ -72,8 +72,9 @@ $heading2Size: 2em;
 @import "../template/theme";
 // ---------------------------------------------
 .reveal {
-	--r-background-color: rgb(60 60 60);
 	--r-muted-color: rgb(196,196,196);
+	--r-selection-color: var(--r-background-color);
+	--r-selection-background-color: var(--r-heading-color);
 	h1 {
 		font-weight: bold;
 	}
