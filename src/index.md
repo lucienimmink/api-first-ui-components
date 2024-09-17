@@ -147,6 +147,116 @@ Custom elements manifest is an effort to bring together tool owners to standardi
 
 ---
 
+<!-- .slide: data-theme="black" data-background-emoji="👩‍💻" -->
+## Custom Element Manifest
+
+```json[0|9-20|45-60|61-70|72-77]
+{
+  "kind": "javascript-module",
+  "path": "components/hello-world.ts",
+  "declarations": [
+    {
+      "kind": "class",
+      "description": "Hello generated world! Click for a gift or a bomb",
+      "name": "HelloWorld",
+      "cssProperties": [
+        {
+          "description": "Controls the text colour",
+          "name": "--text-color",
+          "default": "black"
+        },
+        {
+          "description": "Controls the background colour",
+          "name": "--background-color",
+          "default": "red"
+        }
+      ],
+      "members": [
+        {
+          "kind": "field",
+          "name": "type",
+          "type": {
+            "text": "string"
+          },
+          "default": "\"wonderful\"",
+          "description": "What type is the world today?",
+          "attribute": "type"
+        },
+        {
+          "kind": "method",
+          "name": "eventFunctionGift",
+          "privacy": "private",
+          "description": "Write function that dispatches the event Gift"
+        },
+        {
+          "kind": "method",
+          "name": "eventFunctionBomb",
+          "privacy": "private",
+          "description": "Write function that dispatches the event Bomb"
+        }
+      ],
+      "events": [
+        {
+          "name": "Gift",
+          "type": {
+            "text": "Event"
+          },
+          "description": "gift - I'm bearing a gift"
+        },
+        {
+          "name": "Bomb",
+          "type": {
+            "text": "Event"
+          },
+          "description": "bomb - This was a mistake..."
+        }
+      ],
+      "attributes": [
+        {
+          "name": "type",
+          "type": {
+            "text": "string"
+          },
+          "default": "wonderful",
+          "description": "What type is the world today?",
+          "fieldName": "type"
+        }
+      ],
+      "superclass": {
+        "name": "LitElement",
+        "package": "lit"
+      },
+      "tagName": "hello-world",
+      "customElement": true
+    }
+  ],
+  "exports": [
+    {
+      "kind": "js",
+      "name": "HelloWorld",
+      "declaration": {
+        "name": "HelloWorld",
+        "module": "components/hello-world.ts"
+      }
+    },
+    {
+      "kind": "custom-element-definition",
+      "name": "hello-world",
+      "declaration": {
+        "name": "HelloWorld",
+        "module": "components/hello-world.ts"
+      }
+    }
+  ]
+}
+```
+
+<p>
+  <img src="/assets/icons/javascript.svg" class="icon icon-inline" alt=""> custom-elements.json
+</p><!-- .element: class="filename" -->
+
+---
+
 <!-- .slide: data-theme="black" data-background-emoji="🩻" data-clippy="Did you know that paperclips never wear clothes?" -->
 ## Skeleton components
 
@@ -307,9 +417,9 @@ export class HelloWorld extends LitElement {
 ---
 
 <!-- .slide: data-theme="black" data-block="true" data-background-emoji="🪄"-->
-## Generate and use
+## 🧙‍♂️ magic time ✨🌈
 
-<api-viewer src="./src/custom-elements.json" selected="hello-world">API viewer not available</api-viewer>
+<api-viewer src="./src/custom-elements.json" selected="hello-world">API viewer not available</api-viewer><!-- .element: class="fragment fade-in" -->
 
 ---
 
@@ -337,12 +447,15 @@ Automation as a Gift<!-- .element: class="fragment fade-in-then-semi-out" -->
 ## Getting started
 
 <ul>
-    <li><a href="https://lit.dev">lit.dev</a> <span class="muted">(web component library)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
-    <li><a href="https://custom-elements-manifest.open-wc.org/">custom-elements-manifest.open-wc.org</a> <span class="muted">(CEM)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
-    <li><a href="https://custom-elements-manifest.open-wc.org/analyzer/plugins/intro/">custom-elements-manifest.open-wc.org/analyzer/plugins/intro/</a> <span class="muted">(AaaG)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
-    <li><a href="https://github.com/lucienimmink/skeleton-component-generator">skeleton-component-generator</a> <span class="muted">(AaaG - pure API-first)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
-    <li><a href="https://api-first-ui-components.netlify.app/">api-first-ui-components.netlify.app</a> <span class="muted">(this presentation)</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
+    <li><a href="https://lit.dev">lit.dev</a> <span class="muted">(web component library)</span></li><!-- .element: class="fragment fade-in" -->
+    <li><a href="https://custom-elements-manifest.open-wc.org/">custom-elements-manifest.open-wc.org</a> <span class="muted">(CEM)</span></li><!-- .element: class="fragment fade-in" -->
+    <li><a href="https://custom-elements-manifest.open-wc.org/analyzer/plugins/intro/">custom-elements-manifest.open-wc.org/analyzer/plugins/intro/</a> <span class="muted">(AaaG)</span></li><!-- .element: class="fragment fade-in" -->
+    <li><a href="https://github.com/lucienimmink/skeleton-component-generator">github.com/lucienimmink/skeleton-component-generator</a> <span class="muted">(AaaG - pure API-first)</span></li><!-- .element: class="fragment fade-in" -->
+    <li><a href="https://medium.com/team-rockstars-it/api-first-ui-components-c24fd242053d">medium.com/team-rockstars-it/api-first-ui-components-c24fd242053d</a> <span class="muted">(written version)</span></li><!-- .element: class="fragment fade-in" -->
+    <li><a href="https://api-first-ui-components.netlify.app/">api-first-ui-components.netlify.app</a> <span class="muted">(this presentation)</span></li><!-- .element: class="fragment fade-in" -->
 </ul>
+
+<span class="muted">📸 this is the best time to take a picture</span><!-- .element: class="fragment muted fade-in" -->
 
 ---
 
@@ -364,4 +477,3 @@ Contact me:
 
 🏢 [linkedin.com/in/lucien-immink](https://www.linkedin.com/in/lucien-immink/) <br >
 🐘 [techhub.social/@lucienimmink](https://techhub.social/@lucienimmink) <br >
-🌐 [api-first-ui-components.netlify.app](https://api-first-ui-components.netlify.app/)

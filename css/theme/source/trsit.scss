@@ -190,6 +190,9 @@ $heading2Size: 2em;
 		opacity: 0.75;
 		font-size: calc(40px * 0.7);
 	}
+	.fragment.muted.fade-in-then-semi-out.current-fragment {
+		opacity: 0.75;
+	}
 }
 
 // scrollbars on windows -----------------------
