@@ -138,7 +138,7 @@ Custom elements manifest is an effort to bring together tool owners to standardi
 ---
 
 <!-- .slide: data-theme="black" data-background-emoji="🤔" -->
-## API-first or not to API-first
+## Design-first or not to design-first
 
 <ul>
     <li>Write CEM first <span class="muted">or</span></li><!-- .element: class="fragment fade-in-then-semi-out" -->
