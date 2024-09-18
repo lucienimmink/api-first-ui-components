@@ -150,7 +150,7 @@ Custom elements manifest is an effort to bring together tool owners to standardi
 <!-- .slide: data-theme="black" data-background-emoji="👩‍💻" -->
 ## Custom Element Manifest
 
-```json[0|9-20|45-60|61-70|72-77]
+```json[0|9-20|45-60|61-70]
 {
   "kind": "javascript-module",
   "path": "components/hello-world.ts",
