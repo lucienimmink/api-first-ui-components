@@ -1,5 +1,5 @@
 <!-- .slide: data-theme="black" data-background-emoji="✨"-->
-# API-first UI components
+# Design-First APIs for UI Components
 
 <span>🌐 [api-first-ui-components.netlify.app](https://api-first-ui-components.netlify.app/)</span>
 
