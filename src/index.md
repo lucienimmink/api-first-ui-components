@@ -475,5 +475,5 @@ Automation as a Gift<!-- .element: class="fragment fade-in-then-semi-out" -->
 
 Contact me:
 
+🦋 [@lucienimmink.bsky.social](https://bsky.app/profile/lucienimmink.bsky.social) <br >
 🏢 [linkedin.com/in/lucien-immink](https://www.linkedin.com/in/lucien-immink/) <br >
-🐘 [techhub.social/@lucienimmink](https://techhub.social/@lucienimmink) <br >
