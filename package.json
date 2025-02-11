@@ -104,7 +104,7 @@
   },
   "homepage": "https://github.com/lucienimmink/api-first-ui-components#readme",
   "volta": {
-    "node": "22.13.1",
+    "node": "22.14.0",
     "npm": "10.9.2"
   }
 }
