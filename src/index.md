@@ -477,8 +477,3 @@ Contact me:
 
 🦋 [@lucienimmink.bsky.social](https://bsky.app/profile/lucienimmink.bsky.social) <br >
 🏢 [linkedin.com/in/lucien-immink](https://www.linkedin.com/in/lucien-immink/) <br >
-
-<!-- .slide: data-theme="black" -->
----
-
-![QR code](/assets/review-my-session.png)<!-- .element: style="max-height: 50vh" -->
